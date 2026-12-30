@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://dheochristian.github.io/personal-web-yohanes-dheo/sitemap.xml
